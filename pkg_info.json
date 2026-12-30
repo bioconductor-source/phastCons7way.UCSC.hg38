@@ -1,0 +1,8 @@
+{
+  "filename": "phastCons7way.UCSC.hg38_3.7.1.tar.gz",
+  "maintainer": "Robert Castelo <robert.castelo@upf.edu>",
+  "package": "phastCons7way.UCSC.hg38",
+  "source_ver": "src/contrib/phastCons7way.UCSC.hg38_3.7.1.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/phastCons7way.UCSC.hg38_3.7.1.tar.gz",
+  "version": "3.7.1"
+}
